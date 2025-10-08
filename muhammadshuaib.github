@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MUHAMMAD SHUAIB — Professional Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="home">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="intro">
+      <h1>MUHAMMAD SHUAIB</h1>
+      <p>Software Developer / Data Analyst</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>[Your bio goes here]</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Role at Company</h3>
+      <span>Dates</span>
+      <p>What you did / achievements</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Project Title</h3>
+      <p>Description, tech stack, images / links</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>JavaScript</li>
+      <li>Data Analysis</li>
+      <li>Machine Learning</li>
+      <li>SQL</li>
+      <li>HTML / CSS</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>You can reach me at:</p>
+    <ul>
+      <li>Email: <a href="mailto:shuaibkureshi@gmail.com">shuaibkureshi@gmail.com</a></li>
+      <li>Phone: +92 301 567 6099</li>
+    </ul>
+    <form action="mailto:shuaibkureshi@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Your name" required />
+      <input type="email" name="Email" placeholder="Your email" required />
+      <textarea name="Message" placeholder="Your message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Muhammad Shuaib. All rights reserved.</p>
+  </footer>
+</body>
+</html>
